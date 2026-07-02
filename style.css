@@ -1,0 +1,165 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Georgia, serif;
+    background:#f2f2f2;
+    display:flex;
+    justify-content:center;
+    padding:30px;
+}
+
+.resume{
+
+    width:1000px;
+    background:white;
+    display:grid;
+    grid-template-columns:35% 65%;
+    box-shadow:0 0 15px rgba(0,0,0,.2);
+
+}
+
+.left{
+
+    background:#9f9791;
+    color:white;
+    padding:30px;
+
+}
+
+
+
+.left h2{
+
+    letter-spacing:8px;
+    font-size:24px;
+    border-bottom:3px solid white;
+    display:inline-block;
+    margin-bottom:20px;
+
+}
+
+.left section{
+
+    margin-bottom:40px;
+
+}
+
+.left p{
+
+    font-size:20px;
+    line-height:1.8;
+
+}
+
+.left ul{
+
+    margin-left:30px;
+
+}
+
+.left li{
+
+    margin-bottom:15px;
+    font-size:20px;
+
+}
+
+.edu{
+
+    margin-bottom:25px;
+
+}
+
+.edu h3{
+
+    font-size:20px;
+    margin-bottom:10px;
+
+}
+
+.right{
+
+    padding:40px;
+
+}
+
+.header{
+
+    margin-bottom:50px;
+    margin-top:20px;
+
+}
+
+.header h1{
+
+    font-size:60px;
+    letter-spacing:3px;
+
+}
+
+.header h3{
+
+    font-size:30px;
+    font-weight:normal;
+
+}
+
+.right h2{
+
+    letter-spacing:10px;
+    font-size:40px;
+    margin-bottom:20px;
+
+}
+
+.right p{
+
+    font-size:24px;
+    line-height:1.6;
+
+}
+
+.right ul{
+
+    margin-top:20px;
+    margin-left:35px;
+
+}
+
+.right li{
+
+    font-size:24px;
+    margin-bottom:15px;
+
+}
+
+hr{
+
+    margin:35px 0;
+
+}
+
+.swot{
+
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:50px;
+    margin-top:30px;
+
+}
+
+.swot h3{
+
+    font-size:30px;
+    margin-bottom:20px;
+
+}
+
+.swot li{
+
+    font-size:22px;
+}
